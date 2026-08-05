@@ -123,6 +123,6 @@ Registered Mobile
 
 ## Author
 
-Nilay Soni
+Khush Dutt Sharma
 
 B.Tech Computer Science Engineering
